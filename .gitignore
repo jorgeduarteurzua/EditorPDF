@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# PyInstaller / instalador (se regeneran con build_installer.ps1)
+build/
+dist/
+*.spec
+installer/
+
+# Editores y sistema
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Pruebas y temporales
+*_editado.pdf
+*.log
